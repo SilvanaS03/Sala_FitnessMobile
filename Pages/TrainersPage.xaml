@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Sala_FitnessMobile.Pages.TrainersPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Trainers">
+
+    <VerticalStackLayout Padding="12" Spacing="10">
+
+        <Button
+            x:Name="addTrainerButton"
+            Text="Add Trainer"
+            Clicked="OnAddClicked" />
+
+        <CollectionView
+            x:Name="trainersCollection"
+            SelectionMode="Single"
+            SelectionChanged="OnSelectionChanged">
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame Padding="10" Margin="0,0,0,8">
+                        <VerticalStackLayout>
+                            <Label Text="{Binding FullName}" FontAttributes="Bold"/>
+                            <Label Text="{Binding Phone}"/>
+                        </VerticalStackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+
+        </CollectionView>
+
+        <Button
+            x:Name="deleteSelectedButton"
+            Text="Delete Selected"
+            Clicked="OnDeleteClicked" />
+
+    </VerticalStackLayout>
+</ContentPage>
+

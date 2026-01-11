@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Sala_FitnessMobile.Pages.RegisterPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Register">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="12">
+
+            <Label Text="Înregistrare"
+                   FontSize="26"
+                   FontAttributes="Bold" />
+
+            <Label Text="Username" />
+            <Entry x:Name="usernameEntry" Placeholder="ex: silvana" />
+
+            <Label Text="Email" />
+            <Entry x:Name="emailEntry" Keyboard="Email" Placeholder="ex: user@email.com" />
+
+            <Label Text="Parolă" />
+            <Entry x:Name="passwordEntry" IsPassword="True" Placeholder="minim 4 caractere" />
+
+            <Button Text="Create Account" Clicked="OnRegisterClicked" />
+
+            <Label x:Name="messageLabel" TextColor="Red" IsVisible="False" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

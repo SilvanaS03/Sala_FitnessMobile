@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Sala_FitnessMobile.Pages.HomePage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Sala Fitness">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="16">
+
+            <Label Text="Sala Fitness"
+                   FontSize="32"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Bun venit! Autentifică-te sau creează un cont."
+                   FontSize="16"
+                   HorizontalTextAlignment="Center" />
+
+            <Label x:Name="statusLabel"
+                   FontSize="14"
+                   HorizontalTextAlignment="Center" />
+
+            <Button x:Name="loginButton"
+                    Text="Login"
+                    Clicked="OnLoginClicked" />
+
+            <Button x:Name="registerButton"
+                    Text="Register"
+                    Clicked="OnRegisterClicked" />
+
+            <Button x:Name="logoutButton"
+                    Text="Logout"
+                    IsVisible="False"
+                    Clicked="OnLogoutClicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

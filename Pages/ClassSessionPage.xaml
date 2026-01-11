@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Sala_FitnessMobile.Pages.ClassSessionsPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Class Sessions">
+
+    <VerticalStackLayout Padding="12" Spacing="10">
+
+        <Button
+            x:Name="addSessionButton"
+            Text="Add Session"
+            Clicked="OnAddClicked" />
+
+        <CollectionView
+            x:Name="sessionsCollection"
+            SelectionMode="Single"
+            SelectionChanged="OnSelectionChanged">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame Padding="10" Margin="0,0,0,8">
+                        <VerticalStackLayout Spacing="4">
+                            <Label Text="{Binding StartDateTime}" FontAttributes="Bold" />
+                            <Label Text="{Binding TrainerId, StringFormat='TrainerId: {0}'}" />
+                            <Label Text="{Binding ClassTypeId, StringFormat='ClassTypeId: {0}'}" />
+                            <Label Text="{Binding Capacity, StringFormat='Capacity: {0}'}" />
+                        </VerticalStackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <Button
+            x:Name="deleteSelectedButton"
+            Text="Delete Selected"
+            BackgroundColor="#B00020"
+            TextColor="White"
+            Clicked="OnDeleteClicked" />
+
+    </VerticalStackLayout>
+</ContentPage>

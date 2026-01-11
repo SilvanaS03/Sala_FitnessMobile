@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Sala_FitnessMobile.Pages.ClassSessionEditPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Ședință">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="10">
+
+            <Label Text="Antrenor" />
+            <Picker x:Name="trainerPicker"
+                    ItemDisplayBinding="{Binding FullName}" />
+
+            <Label Text="Tip clasă" />
+            <Picker x:Name="classTypePicker"
+                    ItemDisplayBinding="{Binding Name}" />
+
+            <Label Text="Dată" />
+            <DatePicker x:Name="datePicker" />
+
+            <Label Text="Oră" />
+            <TimePicker x:Name="timePicker" />
+
+            <Label Text="Capacitate" />
+            <Entry x:Name="capacityEntry"
+                   Keyboard="Numeric"
+                   Placeholder="ex: 20" />
+
+            <Button x:Name="saveButton" Text="Salvează" Clicked="OnSaveClicked" />
+            <Button x:Name="cancelButton" Text="Renunță" Clicked="OnCancelClicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+
+

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Sala_FitnessMobile.Pages.MembershipPlansPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Membership Plans">
+
+    <VerticalStackLayout Padding="12" Spacing="10">
+
+        
+        <Button x:Name="addButton"
+                Text="Add Plan"
+                Clicked="OnAddClicked"/>
+
+        <CollectionView x:Name="plansCollection"
+                        SelectionChanged="OnSelectionChanged">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame Padding="10" Margin="0,0,0,8">
+                        <VerticalStackLayout>
+                            <Label Text="{Binding Name}" FontAttributes="Bold"/>
+                            <Label Text="{Binding MonthlyPrice, StringFormat='Price: {0}'}"/>
+                            <Label Text="{Binding DurationMonths, StringFormat='Duration: {0} months'}"/>
+                        </VerticalStackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <Button x:Name="deleteButton"
+                Text="Delete Selected"
+                Clicked="OnDeleteClicked"/>
+
+    </VerticalStackLayout>
+</ContentPage>
+

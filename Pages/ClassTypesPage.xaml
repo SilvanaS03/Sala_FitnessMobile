@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Sala_FitnessMobile.Pages.ClassTypesPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Class Types">
+
+    <VerticalStackLayout Padding="12" Spacing="10">
+
+        <Button
+            x:Name="addClassTypeButton"
+            Text="Add Class Type"
+            Clicked="OnAddClicked"/>
+
+        <CollectionView
+            x:Name="typesCollection"
+            SelectionChanged="OnSelectionChanged">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame Padding="10" Margin="0,0,0,8">
+                        <Label Text="{Binding Name}" FontAttributes="Bold"/>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <Button
+            x:Name="deleteSelectedButton"
+            Text="Delete Selected"
+            Clicked="OnDeleteClicked"/>
+
+    </VerticalStackLayout>
+</ContentPage>

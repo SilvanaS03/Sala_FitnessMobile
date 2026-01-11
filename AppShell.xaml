@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="Sala_FitnessMobile.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:pages="clr-namespace:Sala_FitnessMobile.Pages"
+    FlyoutBehavior="Disabled">
+
+    <FlyoutItem Title="Acasă" Route="home">
+        <ShellContent Route="homePage" ContentTemplate="{DataTemplate pages:HomePage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Antrenori" Route="trainers">
+        <ShellContent Route="trainersPage" ContentTemplate="{DataTemplate pages:TrainersPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Tipuri clase" Route="classTypes">
+        <ShellContent Route="classTypesPage" ContentTemplate="{DataTemplate pages:ClassTypesPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Abonamente" Route="membershipPlans">
+        <ShellContent Route="membershipPlansPage" ContentTemplate="{DataTemplate pages:MembershipPlansPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Ședințe" Route="classSessions">
+        <ShellContent Route="classSessionsPage" ContentTemplate="{DataTemplate pages:ClassSessionsPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Rezervările mele" Route="bookings">
+        <ShellContent Route="bookingsPage" ContentTemplate="{DataTemplate pages:BookingsPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Utilizatori (Admin)" Route="users">
+        <ShellContent Route="usersPage" ContentTemplate="{DataTemplate pages:UsersPage}" />
+    </FlyoutItem>
+
+</Shell>
